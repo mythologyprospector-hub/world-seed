@@ -48,6 +48,7 @@ It is deliberately **mission-portable and operator-aware**:
 - [PROJECT_TREE_RECOVERY.md](PROJECT_TREE_RECOVERY.md) — experimental explicit-scope project-tree capture/restore, manifests, and acceptance limits.
 - [scripts/export_github_operating_records.py](scripts/export_github_operating_records.py) — read-only, paginated export of supported GitHub operating-record metadata to private storage.
 - [ONBOARDING_PROMPT.md](ONBOARDING_PROMPT.md) — reusable prompt for a fresh chat or builder.
+- [KNOWLEDGE_CONTINUITY_PROTOCOL.md](KNOWLEDGE_CONTINUITY_PROTOCOL.md) — operational protocol for preserving, retrieving, connecting, and developing durable intellectual work in an operator-configured private Idea Atlas.
 - [profiles/ACCOUNT_PROFILE.template.md](profiles/ACCOUNT_PROFILE.template.md) — a generic template to copy into an operator-approved, access-controlled location. Real operator profiles do not belong in the distributable seed.
 
 - [INTAKE_DOCK.md](INTAKE_DOCK.md) — local Intake Dock workspace, privacy boundary, remote-provisioning status, and acceptance scope.
