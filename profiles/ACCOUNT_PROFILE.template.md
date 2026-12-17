@@ -37,6 +37,9 @@
 - Shared workflow conventions:
 - Shared services and canonical contracts:
 - External dependencies:
+- Optional private Idea Atlas repository (owner/name or URL):
+- Expected repository visibility and permitted read/write workflow:
+- Atlas access verified on (date/ref):
 - Independent backup location and recovery owner:
 
 ## Profile provenance and disclosure
