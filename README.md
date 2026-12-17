@@ -40,6 +40,7 @@ It is deliberately **mission-portable and operator-aware**:
 - [AUDIT_SYSTEM.md](AUDIT_SYSTEM.md) — mandatory rolling repository, cross-repository, and account-wide audits.
 - [templates/expected-inventory.template.json](templates/expected-inventory.template.json) and [templates/expected-contracts.template.json](templates/expected-contracts.template.json) — non-authoritative starting points for private audit inventories.
 - [CONSISTENCY_STANDARD.md](CONSISTENCY_STANDARD.md) — shared editorial, code-commenting, naming, repository-layout, process, and quality standards.
+- [VISUAL_DOCUMENTATION_PROTOCOL.md](VISUAL_DOCUMENTATION_PROTOCOL.md) — when and how builders create, preserve, embed, validate, and maintain useful editable visuals in project documentation.
 - [MACHINE_PROFILE.md](MACHINE_PROFILE.md) — portable machine-discovery procedure.
 - [scripts/collect_machine_profile.py](scripts/collect_machine_profile.py) — local-only, allowlisted machine readiness report; no upload or secret collection.
 - [PROFILE_PACKAGES.md](PROFILE_PACKAGES.md) — the canonical boundary between portable seed, private operator profile, and personal-data package.
