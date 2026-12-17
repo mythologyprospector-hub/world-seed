@@ -22,11 +22,12 @@ Episteme, Praxis, and the other experimental projects are lessons and historical
 1. **Close demonstrated foundation blockers** that prevent a clean generation, usable generated onboarding, safe project boundaries, meaningful verification, or the trial itself. Do not add polish or capabilities merely because they might be useful someday.
 2. **Finish the terminal-visibility path already underway.** Keep this deliberately bounded to the opt-in local terminal journal, an explicit reviewed handoff to the configured private Intake Dock / Miracle Depot, and the explicit near-real-time snapshot wrapper needed to let the operator and assistant inspect command output. Preserve local-only raw journaling, require deliberate invocation, verify the remote destination is private, bound and cautiously redact shared reports, state that redaction is heuristic, and never describe snapshots as a live chat connection. Verify with harmless synthetic commands before relying on it. Do not upload sensitive output.
 3. **Run the factory acceptance trial.** Generate a fresh disposable project from World Seed alone, have a fresh builder follow its generated instructions and build a genuinely useful end-to-end slice, run meaningful tests, and record evidence and factory-caused defects. Fix only the defects that prevent this acceptance bar, then repeat the trial.
+4. **Owner-authorized knowledge-continuity documentation exception.** Establish and maintain the portable, documentation-only retrieval/capture protocol in `KNOWLEDGE_CONTINUITY_PROTOCOL.md`, its onboarding instructions, and the compact ChatGPT Custom Instructions pointer. This exception does not authorize a runtime memory service, background monitoring, automatic chat ingestion, broad account audit, or unrelated continuity infrastructure. The actual private Idea Atlas remains a separate operator-profile configuration and requires verified access.
 
 ### Explicitly deferred until after project-quality proof
 
 - Recovery expansion, broad recovery acceptance, account-wide recovery, and restoration engineering.
-- Omni-context, general memory/continuity infrastructure beyond the bounded terminal journal and handoff required above.
+- Runtime omni-context, general memory/continuity infrastructure, background monitoring, and automatic conversation ingestion beyond the documentation-only knowledge-continuity protocol explicitly authorized above.
 - Broad account/repository audits that do not resolve a concrete trial blocker.
 - New subsystems, optional features, architecture redesigns, unrelated cleanup, and revival or preservation of experimental projects.
 - Any GitHub reset or destructive repository action before the quality gate and a separate exact inventory/authorization gate.
