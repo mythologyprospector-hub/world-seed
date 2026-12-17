@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">Operations Center trust boundaries</title>
+<desc id="desc">Untrusted AI-generated content enters as a proposal. A local policy boundary validates it. Human approval is a separate authority boundary. Execution occurs only inside a bounded local executor. Raw terminal evidence stays local unless reviewed and deliberately published.</desc>
+<defs>
+<style>
+.bg{fill:#f8fafc}.zone{fill:#fff;stroke:#667085;stroke-width:2;stroke-dasharray:9 6}.blue{fill:#eaf2ff;stroke:#3568b8;stroke-width:2}.gold{fill:#fff4d6;stroke:#9a6b12;stroke-width:2}.green{fill:#e8f6ef;stroke:#27764b;stroke-width:2}.red{fill:#fff0f0;stroke:#b42318;stroke-width:2}.purple{fill:#f1eaff;stroke:#7652a6;stroke-width:2}.t{font:700 21px system-ui,sans-serif;fill:#172033}.s{font:16px system-ui,sans-serif;fill:#344054}.xs{font:14px system-ui,sans-serif;fill:#475467}.a{stroke:#475467;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#475467"/></marker>
+</defs>
+<rect width="1200" height="540" rx="20" class="bg"/>
+<text x="600" y="42" text-anchor="middle" class="t" font-size="27">Trust boundaries and data handling</text>
+<rect x="35" y="85" width="245" height="365" rx="18" class="zone"/>
+<text x="157" y="120" text-anchor="middle" class="t">Untrusted input</text>
+<rect x="60" y="155" width="195" height="105" rx="12" class="blue"/>
+<text x="157" y="193" text-anchor="middle" class="t">AI proposal</text><text x="157" y="222" text-anchor="middle" class="s">Text is not authority</text>
+<rect x="60" y="290" width="195" height="105" rx="12" class="blue"/>
+<text x="157" y="328" text-anchor="middle" class="t">GitHub artifact</text><text x="157" y="357" text-anchor="middle" class="s">Transport is not approval</text>
+<path d="M280 205 H320" class="a"/>
+<rect x="325" y="85" width="250" height="365" rx="18" class="zone"/>
+<text x="450" y="120" text-anchor="middle" class="t">Local validation</text>
+<rect x="350" y="155" width="200" height="105" rx="12" class="red"/>
+<text x="450" y="193" text-anchor="middle" class="t">Policy gate</text><text x="450" y="222" text-anchor="middle" class="s">Schema · caller · digest</text>
+<rect x="350" y="290" width="200" height="105" rx="12" class="gold"/>
+<text x="450" y="328" text-anchor="middle" class="t">Human gate</text><text x="450" y="357" text-anchor="middle" class="s">Explicit one-time approval</text>
+<path d="M575 342 H615" class="a"/>
+<rect x="620" y="85" width="250" height="365" rx="18" class="zone"/>
+<text x="745" y="120" text-anchor="middle" class="t">Local execution</text>
+<rect x="645" y="155" width="200" height="105" rx="12" class="green"/>
+<text x="745" y="193" text-anchor="middle" class="t">Bounded executor</text><text x="745" y="222" text-anchor="middle" class="s">Allowlisted operation</text>
+<rect x="645" y="290" width="200" height="105" rx="12" class="purple"/>
+<text x="745" y="328" text-anchor="middle" class="t">Local journal</text><text x="745" y="357" text-anchor="middle" class="s">Raw output stays local</text>
+<path d="M870 342 H910" class="a"/>
+<rect x="915" y="85" width="250" height="365" rx="18" class="zone"/>
+<text x="1040" y="120" text-anchor="middle" class="t">Reviewed publication</text>
+<rect x="940" y="155" width="200" height="105" rx="12" class="gold"/>
+<text x="1040" y="193" text-anchor="middle" class="t">Human review</text><text x="1040" y="222" text-anchor="middle" class="s">Inspect / redact derivative</text>
+<rect x="940" y="290" width="200" height="105" rx="12" class="blue"/>
+<text x="1040" y="328" text-anchor="middle" class="t">Private GitHub</text><text x="1040" y="357" text-anchor="middle" class="s">Explicit publish + read-back</text>
+<text x="600" y="490" text-anchor="middle" class="xs">Any missing, altered, expired, or unverifiable state rejects the operation. No approval propagates to a later action.</text>
+</svg>

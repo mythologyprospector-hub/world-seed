@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Jimmy's Operations Center architecture</title>
+<desc id="desc">A desktop workspace connects a conversation surface and World Seed context to a proposal and approval interface, then to a local policy bridge and the existing journaled terminal. Reviewed evidence can be published to GitHub.</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#344054;stroke-width:2}.blue{fill:#eaf2ff;stroke:#3568b8}.green{fill:#e8f6ef;stroke:#27764b}.gold{fill:#fff4d6;stroke:#9a6b12}.purple{fill:#f1eaff;stroke:#7652a6}.muted{fill:#f0f2f5;stroke:#667085}.t{font:700 22px system-ui,sans-serif;fill:#172033}.s{font:16px system-ui,sans-serif;fill:#344054}.xs{font:14px system-ui,sans-serif;fill:#475467}.arrow{stroke:#475467;stroke-width:3;fill:none;marker-end:url(#arr)}.dash{stroke-dasharray:8 7}
+  </style>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#475467"/></marker>
+</defs>
+<rect class="bg" width="1200" height="760" rx="22"/>
+<text x="600" y="48" text-anchor="middle" class="t" font-size="30">Jimmy's Operations Center</text>
+<text x="600" y="76" text-anchor="middle" class="xs">Proposed logical architecture · not an implementation diagram</text>
+<rect x="60" y="112" width="1080" height="300" rx="22" fill="#eef2f8" stroke="#98a2b3" stroke-width="2"/>
+<text x="88" y="146" class="t">Desktop workspace (Tauri is the current candidate)</text>
+<rect x="95" y="174" width="300" height="170" rx="14" class="blue"/>
+<text x="245" y="210" text-anchor="middle" class="t">Conversation surface</text>
+<text x="245" y="244" text-anchor="middle" class="s">Existing ChatGPT session</text>
+<text x="245" y="270" text-anchor="middle" class="s">or supported AI integration</text>
+<text x="245" y="310" text-anchor="middle" class="xs">Embedding / automation unresolved</text>
+<rect x="450" y="174" width="300" height="170" rx="14" class="purple"/>
+<text x="600" y="210" text-anchor="middle" class="t">World Seed context</text>
+<text x="600" y="244" text-anchor="middle" class="s">Operating rules · project map</text>
+<text x="600" y="270" text-anchor="middle" class="s">authorized memory · evidence</text>
+<text x="600" y="310" text-anchor="middle" class="xs">Repository access is separately authorized</text>
+<rect x="805" y="174" width="300" height="170" rx="14" class="gold"/>
+<text x="955" y="210" text-anchor="middle" class="t">Proposal + approval UI</text>
+<text x="955" y="244" text-anchor="middle" class="s">Exact operation · target · risk</text>
+<text x="955" y="270" text-anchor="middle" class="s">one-time human authorization</text>
+<text x="955" y="310" text-anchor="middle" class="xs">Approval bound to content digest</text>
+<path d="M395 258 H440" class="arrow"/>
+<path d="M750 258 H795" class="arrow"/>
+<path d="M955 344 V470" class="arrow"/>
+<rect x="355" y="470" width="490" height="116" rx="16" class="green"/>
+<text x="600" y="508" text-anchor="middle" class="t">Local policy bridge</text>
+<text x="600" y="540" text-anchor="middle" class="s">Caller validation · allowlist · digest check</text>
+<text x="600" y="565" text-anchor="middle" class="xs">Reject by default · bounded operations only</text>
+<path d="M600 586 V625" class="arrow"/>
+<rect x="355" y="625" width="490" height="95" rx="16" class="muted"/>
+<text x="600" y="662" text-anchor="middle" class="t">Existing journaled terminal / PTY</text>
+<text x="600" y="691" text-anchor="middle" class="s">Execution + local evidence capture</text>
+<rect x="60" y="485" width="240" height="145" rx="14" class="blue"/>
+<text x="180" y="524" text-anchor="middle" class="t">GitHub</text>
+<text x="180" y="556" text-anchor="middle" class="s">Versioned docs</text>
+<text x="180" y="582" text-anchor="middle" class="s">Issues · PRs · decisions</text>
+<text x="180" y="608" text-anchor="middle" class="xs">Not execution authority</text>
+<path d="M355 540 H310" class="arrow dash"/>
+<text x="332" y="522" text-anchor="middle" class="xs">reviewed records</text>
+<rect x="900" y="485" width="240" height="145" rx="14" class="purple"/>
+<text x="1020" y="524" text-anchor="middle" class="t">Evidence review</text>
+<text x="1020" y="556" text-anchor="middle" class="s">Exit status · bounded output</text>
+<text x="1020" y="582" text-anchor="middle" class="s">redaction · journal reference</text>
+<text x="1020" y="608" text-anchor="middle" class="xs">Publication is separate</text>
+<path d="M845 670 H1020 V640" class="arrow"/>
+<path d="M900 558 H845" class="arrow dash"/>
+<text x="872" y="545" text-anchor="middle" class="xs">reviewed handoff</text>
+</svg>
