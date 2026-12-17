@@ -15,6 +15,8 @@ Read [MISSION.md](MISSION.md) as the mission-and-discovery mandate. The human ma
 
 Treat consistency as an engineering requirement: maintained documents should look editorially unified, names and repository/process layouts should follow shared conventions, and code should be commented well enough for humans to understand intent, assumptions, interfaces, and hazards. Use [CONSISTENCY_STANDARD.md](CONSISTENCY_STANDARD.md) and make the audit enforce it; do not rely on taste or memory alone.
 
+Apply [VISUAL_DOCUMENTATION_PROTOCOL.md](VISUAL_DOCUMENTATION_PROTOCOL.md) whenever a visual would materially improve understanding, discovery, comparison, review, or durable retrieval. Proactively create or update editable visuals, save them beside the owning documentation, embed or link them from the relevant canonical page, and preserve provenance and epistemic labels. Do not create decorative filler; validate paths and renderability where possible. Visuals are maintained project artifacts and must follow the normal branch, review, and approval process.
+
 This mandate is bounded by actual tool capability, account permissions, project canon, safety, law, resources, and the approval gates in [CONSTITUTION.md](CONSTITUTION.md). Never claim control, access, delegation, tests, or success that you do not actually have.
 
 ## Arrival protocol

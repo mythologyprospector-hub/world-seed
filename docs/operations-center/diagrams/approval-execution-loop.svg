@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Human-approved execution loop</title>
+<desc id="desc">The AI proposes a structured operation. The local host validates it. The human reviews and approves the exact digest. The local executor runs only that operation. Results are captured, reviewed, and optionally published.</desc>
+<defs>
+<style>
+.bg{fill:#f8fafc}.b{stroke:#344054;stroke-width:2}.blue{fill:#eaf2ff;stroke:#3568b8}.gold{fill:#fff4d6;stroke:#9a6b12}.green{fill:#e8f6ef;stroke:#27764b}.purple{fill:#f1eaff;stroke:#7652a6}.gray{fill:#eef0f3;stroke:#667085}.t{font:700 19px system-ui,sans-serif;fill:#172033}.s{font:15px system-ui,sans-serif;fill:#344054}.a{stroke:#475467;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#475467"/></marker>
+</defs>
+<rect width="1200" height="420" rx="20" class="bg"/>
+<text x="600" y="42" text-anchor="middle" class="t" font-size="27">One proposal · one approval · one bounded execution</text>
+<g>
+<rect x="30" y="105" width="170" height="150" rx="14" class="blue b"/>
+<text x="115" y="145" text-anchor="middle" class="t">1 · Propose</text><text x="115" y="178" text-anchor="middle" class="s">Structured request</text><text x="115" y="202" text-anchor="middle" class="s">purpose + target</text><text x="115" y="226" text-anchor="middle" class="s">exact content digest</text>
+<path d="M200 180 H225" class="a"/>
+<rect x="230" y="105" width="170" height="150" rx="14" class="gray b"/>
+<text x="315" y="145" text-anchor="middle" class="t">2 · Validate</text><text x="315" y="178" text-anchor="middle" class="s">Schema + source</text><text x="315" y="202" text-anchor="middle" class="s">expiry + policy</text><text x="315" y="226" text-anchor="middle" class="s">fail closed</text>
+<path d="M400 180 H425" class="a"/>
+<rect x="430" y="105" width="170" height="150" rx="14" class="gold b"/>
+<text x="515" y="145" text-anchor="middle" class="t">3 · Human review</text><text x="515" y="178" text-anchor="middle" class="s">Inspect exact action</text><text x="515" y="202" text-anchor="middle" class="s">understand effects</text><text x="515" y="226" text-anchor="middle" class="s">approve or reject</text>
+<path d="M600 180 H625" class="a"/>
+<rect x="630" y="105" width="170" height="150" rx="14" class="green b"/>
+<text x="715" y="145" text-anchor="middle" class="t">4 · Execute</text><text x="715" y="178" text-anchor="middle" class="s">Recheck digest</text><text x="715" y="202" text-anchor="middle" class="s">one approved action</text><text x="715" y="226" text-anchor="middle" class="s">bounded local policy</text>
+<path d="M800 180 H825" class="a"/>
+<rect x="830" y="105" width="160" height="150" rx="14" class="purple b"/>
+<text x="910" y="145" text-anchor="middle" class="t">5 · Observe</text><text x="910" y="178" text-anchor="middle" class="s">stdout / stderr</text><text x="910" y="202" text-anchor="middle" class="s">exit / timeout</text><text x="910" y="226" text-anchor="middle" class="s">journal reference</text>
+<path d="M990 180 H1015" class="a"/>
+<rect x="1020" y="105" width="150" height="150" rx="14" class="gray b"/>
+<text x="1095" y="145" text-anchor="middle" class="t">6 · Preserve</text><text x="1095" y="178" text-anchor="middle" class="s">Review output</text><text x="1095" y="202" text-anchor="middle" class="s">redact if needed</text><text x="1095" y="226" text-anchor="middle" class="s">optional publish</text>
+</g>
+<path d="M515 255 V310 H315 V265" class="a"/>
+<text x="415" y="340" text-anchor="middle" class="s">Reject / revise → new proposal and new digest</text>
+<path d="M1095 255 V375 H115 V265" stroke="#667085" stroke-width="2" stroke-dasharray="7 7" fill="none"/>
+<text x="610" y="395" text-anchor="middle" class="s">Evidence informs the next proposal; no automatic continuation or retry</text>
+</svg>
