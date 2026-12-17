@@ -27,6 +27,7 @@ Store in a separate, access-controlled location chosen by the operator. It may i
 - approved public attribution details where needed;
 - machine nicknames, hostnames, clone roots, installed services, and environment-specific procedures;
 - approved account/repository orientation pointers and permission boundaries;
+- an optional `knowledge_atlas` pointer identifying the operator's private intellectual knowledge repository, its owner, expected visibility, and permitted read/write workflow;
 - credential-manager locations or retrieval procedures only when safe to disclose in that private environment—never credential values;
 - profile provenance, verification dates, expiry/recheck rules, and explicit disclosure limits.
 
@@ -50,6 +51,10 @@ At bootstrap, the steward must:
 6. If the package is absent or inaccessible, proceed with universal rules and safe discovery; mark operator-specific assumptions unknown rather than inventing them.
 
 The seed must remain useful when no profile package is available.
+
+### Optional knowledge-atlas pointer
+
+If the operator maintains a private intellectual knowledge atlas, record its repository URL/name, expected owner, expected visibility, and access/workflow constraints in the private operator profile—not in this portable public seed. The steward must verify those facts against live GitHub state before use. The atlas stores intellectual records; it is not a destination for general personal-data archives. See [KNOWLEDGE_CONTINUITY_PROTOCOL.md](KNOWLEDGE_CONTINUITY_PROTOCOL.md).
 
 ## Package format and portability
 
