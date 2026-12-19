@@ -125,11 +125,11 @@ Maintain consistent specifications, naming, documentation, code comments, tests,
 
 ## 9. Relationship to current execution priorities
 
-This document records a long-range strategic vision. It does **not** silently reopen the active execution lock in [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md), authorize new subsystems, or displace the current factory acceptance milestone.
+This document records a long-range strategic vision. It does **not** silently reopen the active execution lock in [MISSION-RESET-AND-ACCEPTANCE.md](../MISSION-RESET-AND-ACCEPTANCE.md), authorize new subsystems, or displace the current factory acceptance milestone.
 
 The immediate factory-first work remains governed by the active scope lock and its acceptance gates. The broader discovery methodology, cross-domain negative-space engine, and expanded coordination capabilities should be developed in the proper sequence after the current gate, unless a specific narrow change is demonstrated to be a blocker.
 
-The current [MISSION.md](MISSION.md), [CONSTITUTION.md](CONSTITUTION.md), [OPERATING_MODEL.md](OPERATING_MODEL.md), [AUTOMATION.md](AUTOMATION.md), and [CONSISTENCY_STANDARD.md](CONSISTENCY_STANDARD.md) remain governing references within their respective scopes. This vision should be reconciled with them during review, not treated as permission to bypass them.
+The repository's [CONSTITUTION.md](../CONSTITUTION.md), [OPERATING_MODEL.md](../OPERATING_MODEL.md), [AUTOMATION.md](../AUTOMATION.md), and [CONSISTENCY_STANDARD.md](../CONSISTENCY_STANDARD.md), together with the active [MISSION-RESET-AND-ACCEPTANCE.md](../MISSION-RESET-AND-ACCEPTANCE.md), remain governing references within their respective scopes. This vision should be reconciled with them during review, not treated as permission to bypass them.
 
 ## 10. Research questions and next development
 
