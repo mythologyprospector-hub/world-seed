@@ -117,6 +117,19 @@ This gate applies to all terminal tasks, tests, builds, Git operations, setup st
 - Explain in ordinary prose outside the block where to paste it and what success should look like.
 - Follow this rule across terminal tasks, tests, builds, Git commands, and the `world-seed-see` terminal visibility wrapper.
 
+## Working-directory-first command rule
+
+**Before giving the human any project command, establish the correct working directory first. Never assume the terminal is already in the intended repository or folder.**
+
+1. Identify the exact repository or directory required by the task from current evidence.
+2. Make the first actionable shell step a `cd` to that location. Prefer a self-contained command such as `cd ~/projects/<repo> && <command>` so the operation cannot accidentally run from an unrelated checkout.
+3. When location ambiguity matters, verify it immediately with `pwd` and, for repositories, `git status --short --branch` before proceeding.
+4. For multi-step command sequences, either keep the sequence anchored with `cd <known-path> && ...` or explicitly re-establish the directory at the start of each separately copyable block.
+5. If the expected checkout path is unknown or multiple worktrees may exist, inspect and identify the correct one before issuing a mutating command. Do not guess a path or silently operate in the current directory.
+6. Explain any necessary path substitution plainly. Do not make the human infer where a command should be run.
+
+This rule applies to all project work: Git, tests, builds, scripts, package/environment management, Codex workflows, and file operations. It complements the terminal command copy-safety gate; a perfectly formatted command is still unsafe if it runs in the wrong directory.
+
 ## Python environment and test execution
 
 For the local `world-seed` checkout at `~/projects/world-seed`, reuse the existing project-local `.venv` managed with `uv`. The verified environment uses Python 3.13 and has the development dependencies, including `pytest` and `jsonschema`, installed.
