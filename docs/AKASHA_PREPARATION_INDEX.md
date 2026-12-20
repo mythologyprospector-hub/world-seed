@@ -9,6 +9,13 @@
 4. [Scientific data — short checklist](AKASHA_DATA_SHORT.md)
 5. [Libraries, archives, texts, and software ecosystems — extended inventory](AKASHA_LIBRARIES_EXTENDED.md)
 6. [Libraries — short checklist](AKASHA_LIBRARIES_SHORT.md)
+7. [Discovery workstation — extended architecture and build specification](AKASHA_DISCOVERY_MACHINE_EXTENDED.md)
+8. [Discovery workstation — short build checklist](AKASHA_DISCOVERY_MACHINE_SHORT.md)
+
+## Workstation design boundary
+- The workstation specification is a planning baseline, not a purchase authorization. Its hard total ceiling is US $10,000 landed cost, with no subscriptions or required paid cloud services.
+- Hardware models, prices, Linux release, firmware, drivers, and compatibility must be rechecked at procurement time. The design uses capability classes rather than permanently freezing product SKUs.
+- The machine is for one operator. Avoid multi-GPU, server, cluster, or elaborate service architecture until measured workloads justify them.
 
 ## Operating principles
 - Prefer free access and free/open-source software; do not assume a free-to-read service is open source or that open-source software makes its data open.
