@@ -2,7 +2,7 @@
 
 **Purpose:** Prepare a future research workstation and the Akasha/World Seed research practice to discover, obtain, preserve, inspect, analyze, and reproduce real-world evidence across disciplines.
 
-## The six working lists
+## The eight inventory documents
 1. [Software — extended inventory](AKASHA_SOFTWARE_EXTENDED.md)
 2. [Software — short checklist](AKASHA_SOFTWARE_SHORT.md)
 3. [Scientific data — extended inventory](AKASHA_DATA_EXTENDED.md)
@@ -11,6 +11,11 @@
 6. [Libraries — short checklist](AKASHA_LIBRARIES_SHORT.md)
 7. [Discovery workstation — extended architecture and build specification](AKASHA_DISCOVERY_MACHINE_EXTENDED.md)
 8. [Discovery workstation — short build checklist](AKASHA_DISCOVERY_MACHINE_SHORT.md)
+
+## Authorized execution boundary
+- The owner has authorized Akasha preparation and implementation as a bounded exception to the World Seed factory freeze. See [Akasha scope and execution charter](AKASHA_SCOPE_AND_EXECUTION_CHARTER.md).
+- The World Seed factory acceptance trial remains unchanged and continues independently.
+- Substantial Akasha implementation belongs in a dedicated project boundary, not as a runtime subsystem inside the factory.
 
 ## Workstation design boundary
 - The workstation specification is a planning baseline, not a purchase authorization. Its hard total ceiling is US $10,000 landed cost, with no subscriptions or required paid cloud services.
