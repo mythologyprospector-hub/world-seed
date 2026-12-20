@@ -13,15 +13,23 @@ Episteme, Praxis, and the other experimental projects are lessons and historical
 
 **The immediate acceptance milestone remains a genuinely useful project produced by World Seed.** This is a bounded test that the system can turn a worthwhile goal into a working result—not the ultimate purpose of the Djinn. A passing unit suite, a complete checklist, or an impressive recovery mechanism cannot substitute for that evidence.
 
-## Active execution lock — 2026-10-23
+## Active execution lock with owner-approved Akasha exception — 2026-12-20
 
 **This section is the controlling scope and finish-line decision for the current World Seed rebuild.** It resolves any broader or older sequencing language elsewhere in the portable seed. This is a feature freeze, not a claim that every existing component is finished.
 
-### The only work allowed before the first successful factory trial
+### The only World Seed factory work allowed before the first successful factory trial
 
 1. **Close demonstrated foundation blockers** that prevent a clean generation, usable generated onboarding, safe project boundaries, meaningful verification, or the trial itself. Do not add polish or capabilities merely because they might be useful someday.
 2. **Finish the terminal-visibility path already underway.** Keep this deliberately bounded to the opt-in local terminal journal, an explicit reviewed handoff to the configured private Intake Dock / Miracle Depot, and the explicit near-real-time snapshot wrapper needed to let the operator and assistant inspect command output. Preserve local-only raw journaling, require deliberate invocation, verify the remote destination is private, bound and cautiously redact shared reports, state that redaction is heuristic, and never describe snapshots as a live chat connection. Verify with harmless synthetic commands before relying on it. Do not upload sensitive output.
 3. **Run the factory acceptance trial.** Generate a fresh disposable project from World Seed alone, have a fresh builder follow its generated instructions and build a genuinely useful end-to-end slice, run meaningful tests, and record evidence and factory-caused defects. Fix only the defects that prevent this acceptance bar, then repeat the trial.
+
+### Owner-authorized Akasha exception — 2026-12-20
+
+The human owner explicitly authorized Akasha preparation and implementation as a bounded exception to the World Seed factory freeze. The exception is defined in [docs/AKASHA_SCOPE_AND_EXECUTION_CHARTER.md](docs/AKASHA_SCOPE_AND_EXECUTION_CHARTER.md).
+
+Akasha may proceed in a separate project lane while the factory trial continues. Its permitted work includes research, inventories, prior-art comparisons, architecture experiments, independent project code, connectors, adapters, parsers, provenance and metadata tools, small lawful sample datasets, synthetic fixtures, and local tests.
+
+This exception does **not** change the factory trial, authorize unrelated factory work, create a factory dependency, authorize purchases or subscriptions, or waive separate approval gates for merges, destructive repository actions, security changes, or controlled data. Substantial implementation must live in a dedicated project boundary rather than becoming a runtime subsystem inside the World Seed factory. The factory trial remains an independent, unchanged obligation.
 
 ### Explicitly deferred until after project-quality proof
 
