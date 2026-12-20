@@ -90,3 +90,21 @@ Retain exact test commands, versions, fixtures, expected outcomes, failures, and
 The owner has authorized the bounded Akasha exception described here. The steward may make ordinary reversible technical decisions within it and must preserve the owner's approval gate for consequential actions. Any material expansion beyond the stated resource, privacy, access, repository, or factory boundaries requires a new explicit decision.
 
 **The factory trial continues. Akasha proceeds in parallel, independently, and without changing the factory's finish line.**
+
+## 9. Existing work and prior-art boundaries
+
+A first read-only inspection of the owner's accessible repositories found important adjacent work. These projects are not interchangeable:
+
+- **Idea Atlas** (`mythologyprospector-hub/idea-atlas`) already owns the private, human-facing map of the owner's ideas, questions, hypotheses, investigations, evidence, models, and cross-disciplinary connections. Its Markdown/YAML records distinguish epistemic status and typed relationships. Akasha should not duplicate that purpose or absorb the Atlas. A future, explicit export/import contract may let Akasha contribute source-backed findings to the Atlas, but no integration is assumed.
+- **Knowledge Index Acceptance** (`mythologyprospector-hub/knowledge-index-acceptance`) is a narrow generated-project acceptance fixture for searchable Markdown notes and reproducible tests. It is not the Akasha product and must not be silently repurposed.
+- **Organs** (`mythologyprospector-hub/organs`) is separate runtime infrastructure with explicit service contracts. Akasha should remain independently operable and should use an organ only when a demonstrated requirement justifies that dependency.
+- **Miracle Depot** (`mythologyprospector-hub/miracle-depot`) is private staging and handoff infrastructure. It is not Akasha's canonical source catalog, evidence store, or project memory.
+
+Initial external prior-art leads worth evaluating before custom implementation:
+
+- [OpenAlex](https://openalex.org/) and its [API](https://help.openalex.org/api/) provide a free, open scholarly catalog and a connected graph of works, authors, institutions, sources, and topics. Treat it as a candidate discovery source, not as a universal index of all knowledge.
+- [DataCite APIs](https://datacite.org/integrate-workflows/) expose DOI metadata through REST, GraphQL, and OAI-PMH. This is a strong example of why protocol adapters should be modular rather than hardwired to one API style.
+- [Snakemake](https://snakemake.github.io/) and [Nextflow](https://www.nextflow.io/) already provide mature reproducible workflow execution. Akasha should reuse these where a research task benefits from explicit computational pipelines rather than inventing a workflow engine.
+- [CKAN](https://ckan.org/) is established open-source data-catalog software. Evaluate it if Akasha needs to publish or operate a dataset catalog; do not assume a catalog product solves source discovery, evidence reasoning, or preservation by itself.
+
+These are leads, not final selections. Current maintenance, licenses, API terms, quotas, data coverage, Linux compatibility, and actual behavior must be verified at the point a concrete use case depends on them. No software or service is selected merely because it appears in this preliminary list.
