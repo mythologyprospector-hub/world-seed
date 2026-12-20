@@ -98,7 +98,28 @@ Surface resemblance is only a lead. The system must identify the proposed shared
 
 It should deliberately combine independent investigative approaches on the same phenomenon, comparing their assumptions, observations, blind spots, strengths, failures, and disagreements. Convergence can strengthen confidence; disagreement can reveal hidden assumptions or missing variables.
 
-## 6. The system must learn which holes matter
+## 6. Knowledge storage and navigability
+
+World Seed may store knowledge locally, refer to knowledge held elsewhere, or do both. These are complementary capabilities, not competing philosophies. The objective is neither to duplicate everything nor to depend entirely on external sources. It is to preserve valuable material where appropriate while maintaining reliable, useful paths back to knowledge wherever it resides.
+
+The system should develop an intelligent, navigable map of its knowledge landscape. That map should connect:
+
+- locally preserved documents, datasets, observations, code, models, and discoveries;
+- external sources such as papers, books, repositories, archives, databases, and other durable resources;
+- the claims, concepts, evidence, methods, and entities found within those sources;
+- relationships among sources and ideas, including support, contradiction, dependence, derivation, analogy, and disagreement;
+- provenance, versions, access paths, retrieval details, and the context in which material was examined;
+- open questions, missing connections, investigative leads, and discoveries that point back to relevant material.
+
+A map entry should do more than say where an item is. It should help explain what the item contains, where it came from, why it matters, what it connects to, and why someone or the system might want to retrieve it. Navigation should support movement from a question to relevant sources, from a source to its claims and evidence, and from those claims to related or conflicting work.
+
+The map is itself an intellectual instrument. By connecting material across locations and domains, it can expose patterns, absences, contradictions, and opportunities that would remain hidden in isolated folders or catalogs.
+
+Storage still matters. Unique observations, original work, important source snapshots, fragile or at-risk resources, and material needed for reproducibility may deserve local preservation. External references can break, content can change or disappear, and access can be lost. The system should therefore record source identity and version where possible, distinguish a live reference from a preserved copy, and make uncertainty about availability visible.
+
+The guiding principle is: **preserve what is valuable, reference what is available elsewhere, and maintain a navigable map connecting knowledge, sources, evidence, relationships, and questions.** The map should make it easy to return to the material and understand why it was connected in the first place.
+
+## 7. The system must learn which holes matter
 
 The objective is not to fill every blank or eliminate every contradiction. Some gaps are trivial, some are illusory, some are impossible to resolve with available evidence, and some should remain open.
 
@@ -114,7 +135,7 @@ The organism should characterize and prioritize investigative opportunities usin
 
 Scores, if used, must not disguise uncertainty or pretend to predict breakthroughs reliably. The system should explain why a lead merits attention and preserve reasons for deferring or rejecting it.
 
-## 7. Evidence, provenance, and epistemic discipline
+## 8. Evidence, provenance, and epistemic discipline
 
 The system must distinguish established results, supported conclusions, promising but untested connections, speculation, unresolved questions, and claims contradicted within a defined scope.
 
@@ -130,7 +151,7 @@ The system should be capable of saying:
 
 Discovery requires the ability to be wrong, notice it, and update without erasing the history of how the error occurred.
 
-## 8. Historical reconstruction: the archive as evidence of intent
+## 9. Historical reconstruction: the archive as evidence of intent
 
 Earlier repositories, ZIP archives, source snapshots, conversations, notes, and abandoned versions are archaeological evidence of the ideas that preceded this formulation.
 
@@ -149,7 +170,7 @@ The objective is not to resurrect obsolete software or force every artifact into
 
 Preserve apparently redundant or contradictory ideas until their relationships are understood. Independent rediscovery, divergence, and abandoned alternatives are themselves useful evidence.
 
-## 9. Relationship to existing World Seed vision
+## 10. Relationship to existing World Seed vision
 
 This principle deepens and connects existing work rather than replacing it:
 
@@ -159,7 +180,7 @@ This principle deepens and connects existing work rather than replacing it:
 
 The Calculemus Principle proposes a deeper unifying hypothesis: these activities may be parts of one recursive intellectual metabolism in which structured knowledge continually generates and reshapes its own investigations.
 
-## 10. Ultimate aspiration
+## 11. Ultimate aspiration
 
 Build an organism that helps people explore the space between what is known, what is represented, what is connected, what is possible, and what remains unexplained.
 
