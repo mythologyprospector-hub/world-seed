@@ -2,11 +2,13 @@
 
 **Purpose:** Prepare a future research workstation and the Akasha/World Seed research practice to discover, obtain, preserve, inspect, analyze, and reproduce real-world evidence across disciplines.
 
-## The four working lists
+## The six working lists
 1. [Software — extended inventory](AKASHA_SOFTWARE_EXTENDED.md)
 2. [Software — short checklist](AKASHA_SOFTWARE_SHORT.md)
 3. [Scientific data — extended inventory](AKASHA_DATA_EXTENDED.md)
 4. [Scientific data — short checklist](AKASHA_DATA_SHORT.md)
+5. [Libraries, archives, texts, and software ecosystems — extended inventory](AKASHA_LIBRARIES_EXTENDED.md)
+6. [Libraries — short checklist](AKASHA_LIBRARIES_SHORT.md)
 
 ## Operating principles
 - Prefer free access and free/open-source software; do not assume a free-to-read service is open source or that open-source software makes its data open.
