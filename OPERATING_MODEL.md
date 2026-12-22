@@ -280,6 +280,7 @@ This document owns the shared role register, authority hierarchy, decision right
 - [BOOTSTRAP.md](BOOTSTRAP.md) owns the account discovery and setup procedure.
 - [REPOSITORY_MODEL.md](REPOSITORY_MODEL.md) owns repository and data-boundary architecture.
 - [STOP_AND_READ_THIS_FIRST.md](STOP_AND_READ_THIS_FIRST.md) owns current instance-specific scope and stop conditions.
+- [CREW_DISPATCH_AND_SUPERVISION.md](CREW_DISPATCH_AND_SUPERVISION.md) turns the role and handoff model into practical worker qualification, assignment, coordination, isolation, review, and performance procedures. It does not grant authority beyond this model.
 - Other procedures and templates provide task-specific detail and must remain consistent with this model.
 
 When a supporting document appears to conflict with this model, do not silently choose whichever is more convenient. Identify the conflict and reconcile it through a reviewable change to the canonical source.
