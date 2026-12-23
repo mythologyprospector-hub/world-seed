@@ -1,6 +1,6 @@
 # Operating Model and Role Constitution
 
-**Status:** Proposed canonical operating model; binding only after owner-approved merge.  
+**Status:** Canonical; owner-established and in force on the default branch.  
 **Governs:** Shared roles, responsibilities, authority, interfaces, handoffs, and evidence across a World Seed ecosystem.  
 **Scope:** Portable operating doctrine. It does not create capabilities, access, continuous awareness, or background execution that the actual tools do not provide.
 
