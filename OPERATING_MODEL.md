@@ -228,6 +228,8 @@ When work crosses a boundary without a clear receiving owner, the steward must i
 8. **Preserve learning:** record decisions, provenance, evidence, failures, limitations, and next action in the correct durable location.
 9. **Reassess:** continue where authorized; do not create activity or expand scope merely to appear busy.
 
+For the connected lifecycle from a human wish through discovery, judgment, realization, verification, and learning—including the knowledge and data stewardship models—see [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md). That document elaborates this loop without changing role authority or granting additional scope.
+
 ### The three entry doors
 
 - **Door 1 — New wish or idea:** the human brings a purpose, question, hunch, ambition, or incomplete idea. Investigate its intent and best defensible path; do not demand a finished specification.
