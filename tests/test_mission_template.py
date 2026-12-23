@@ -1,17 +1,18 @@
-"""Ensure the reusable mission template differs only in its opening mission sentence."""
+"""Ensure the reusable mission template shares the canonical operating method."""
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MISSION_SENTENCE = "**<PROJECT_MISSION_SENTENCE>**"
+OPERATING_METHOD_HEADING = "## How to pursue the mission"
 
 
 def normalized_mission(path: Path) -> str:
     lines = path.read_text(encoding="utf-8").splitlines()
-    if len(lines) < 4 or lines[0] != "# Mission" or not lines[2].startswith("**") or not lines[2].endswith("**"):
-        raise AssertionError(f"{path.name} does not have the canonical mission heading and opening sentence")
-    lines[2] = MISSION_SENTENCE
-    return "\n".join(lines).rstrip() + "\n"
+    try:
+        start = lines.index(OPERATING_METHOD_HEADING)
+    except ValueError as exc:
+        raise AssertionError(f"{path.name} is missing the canonical operating-method heading") from exc
+    return "\n".join(lines[start:]).rstrip() + "\n"
 
 
 class MissionTemplateTests(unittest.TestCase):
