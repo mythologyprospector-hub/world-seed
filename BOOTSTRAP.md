@@ -84,7 +84,9 @@ Also inspect the actual interactive shell and prompt when local machine access i
 
 ## Phase 6 — Establish rolling audit machinery
 
-Before calling the ecosystem bootstrapped, implement the requirements in [AUDIT_SYSTEM.md](AUDIT_SYSTEM.md): define repository, cross-repository, and account-wide coverage; establish the initial baseline and findings ledger; configure appropriate pull-request checks and scheduled/manual audit execution; document the cross-repository permission model; and make coverage gaps visible. Test the audit machinery against a known fixture or safe test environment. If full account-wide access or scheduling cannot yet be configured, explicitly label the ecosystem not audit-ready, record the blocker, and continue with safe partial coverage.
+Subject to the target ecosystem's approved mission and active scope lock, implement the requirements in [AUDIT_SYSTEM.md](AUDIT_SYSTEM.md) before declaring a new ecosystem fully bootstrapped: define repository, cross-repository, and account-wide coverage; establish the initial baseline and findings ledger; configure appropriate pull-request checks and scheduled/manual audit execution; document the cross-repository permission model; and make coverage gaps visible. Test the audit machinery against a known fixture or safe test environment. If full account-wide access or scheduling cannot yet be configured, explicitly label the ecosystem not audit-ready, record the blocker, and continue with safe partial coverage.
+
+**Current World Seed exception:** [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is the controlling scope record for this rebuild and defers broad account-wide audit setup until the first factory-trial acceptance is recorded. Do not use this general bootstrap requirement to expand the current rebuild beyond its approved scope; perform only audit work that directly resolves a concrete blocker to that acceptance path.
 
 ## Phase 7 — Verify and hand off
 
