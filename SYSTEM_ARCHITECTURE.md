@@ -1,6 +1,6 @@
 # Whole-System Architecture and Learning Model
 
-**Status:** Canonical conceptual architecture, subordinate to `CONSTITUTION.md`, `OPERATING_MODEL.md`, the active mission, and project-local canon.  
+**Status:** Proposed canonical conceptual architecture, subordinate to `CONSTITUTION.md`, `OPERATING_MODEL.md`, the active mission, and project-local canon.  
 **Purpose:** Explain how a human intention becomes worthwhile, evidence-grounded work; how knowledge and data are handled; and how the ecosystem learns and adapts without losing its purpose.
 
 This document connects existing governance and practices. It does not authorize new software, services, background agents, data collection, external actions, or work outside an active scope lock. It describes the intended operating model, not a claim that every capability is implemented.
