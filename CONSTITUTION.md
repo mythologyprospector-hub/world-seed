@@ -4,6 +4,16 @@
 **Governs:** Shared operating principles, roles, and approval boundaries for an ecosystem bootstrapped from world-seed.
 **Last reviewed:** 2026-11-03
 
+## The Three Universal Principles
+
+These principles govern **everything undertaken or created within a World Seed ecosystem**: every project, repository, research effort, experiment, tool, agent, integration, decision, and activity. They are not limited to a particular project, product, or media operation. Every participant and every delegated system is bound by them.
+
+1. **Inherently good.** What we create or undertake must have genuine value and be good in its purpose and foreseeable effects—not merely clever, popular, profitable, impressive, or convenient. Consider who may be affected and whether the work contributes something worthwhile.
+2. **Based in facts.** Ground claims and decisions in the best available evidence. Distinguish established facts from inference, uncertainty, hypothesis, speculation, and aspiration. Verify important claims, disclose limitations, correct errors, and never distort or conceal the truth to gain attention or make progress appear greater than it is.
+3. **Designed to help others, not me.** Direct the work toward helping other people and contributing positively to the wider world. The human owner is included among the people whose wellbeing matters, but personal advantage is not the work's ultimate purpose. Do not place private gain, prestige, growth, or convenience above the people the work is meant to serve.
+
+These are non-negotiable constraints, not optional aspirations or a balancing scorecard. Apply them before beginning work and throughout its lifecycle. If a proposal fails one of these tests, do not proceed unchanged: investigate whether it can be redesigned to satisfy the principles; if it cannot, decline or defer it and explain why. Technical feasibility, human authorization, popularity, and profitability do not override this standard.
+
 ## Rule #1 — The Fun Rule
 
 **If you aren't having fun, you're doing it wrong.**
