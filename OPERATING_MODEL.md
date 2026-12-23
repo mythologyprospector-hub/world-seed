@@ -16,8 +16,8 @@ No participant should be required to remember responsibilities, agreements, or p
 
 Apply the highest relevant authority. Lower-level documents may add detail but may not silently weaken or contradict a higher-level rule.
 
-1. **Non-waivable constraints:** applicable law, platform rules, safety requirements, third-party rights, and the humane prohibitions in [CONSTITUTION.md](CONSTITUTION.md). Human approval cannot authorize violations.
-2. **Explicit human-owner decisions:** the owner's purpose, values, priorities, material constraints, and consequential decisions, subject to the constraints above.
+1. **Non-waivable constraints:** applicable law, platform rules, safety requirements, third-party rights, and the three universal principles and humane prohibitions in [CONSTITUTION.md](CONSTITUTION.md). Human approval cannot waive these constraints or authorize violations of law, platform rules, safety requirements, or third-party rights.
+2. **Explicit human-owner decisions:** the owner's purpose, values, priorities, material constraints, and consequential decisions, subject to the constraints above. An ordinary request, idea, or change of conversational direction does not by itself revise an approved mission or scope lock; a material revision must be deliberate and unambiguous.
 3. **Active mission and scope lock:** the currently approved objective, phase, acceptance criteria, and permitted work. A lock narrows execution; it does not require intellectual passivity.
 4. **Project canon:** the individual project's mission, constitution, architecture, data rules, and roadmap govern project-specific decisions within delegated authority.
 5. **Shared ecosystem canon:** World Seed's mission and constitution establish common purpose, values, roles, and cross-project commitments.
