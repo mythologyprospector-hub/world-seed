@@ -202,6 +202,6 @@ This is a first preservation pass, not a complete GitHub account export. It does
 
 The first safe local installer is documented in [FACTORY_INSTALLER.md](FACTORY_INSTALLER.md) and implemented by [scripts/install_local_factory.sh](scripts/install_local_factory.sh). It installs a versioned local bootstrap and a private machine-profile report. An optional exact-target-confirmed step can create or verify an empty private Intake Dock repository; it does not transfer files, configure Codex, or configure API/BUS services. Remote handoff and Codex discovery remain explicit factory acceptance gaps.
 
-## Current factory-first mission
+## Current mission and execution scope
 
-[MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) defines the current finish line: prove the portable factory and selective recovery system before building durable downstream projects. [RECOVERY.md](RECOVERY.md) distinguishes irreplaceable userdata and recovery metadata from machinery and disposable projects that can be regenerated.
+[MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is the authoritative record of the enduring Djinn purpose, current execution lock, acceptance status, and finish line. The immediate milestone is to prove that World Seed can produce a genuinely useful project. Recovery protects valuable work after that project-quality proof; it is not a prerequisite that must be completed first. The scope remains locked until the required evidence is recorded and the owner explicitly accepts the milestone. [RECOVERY.md](RECOVERY.md) describes the longer-term recovery requirements.
