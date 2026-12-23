@@ -2,7 +2,7 @@
 
 **Status:** Canonical
 **Governs:** Shared operating principles, roles, and approval boundaries for an ecosystem bootstrapped from world-seed.
-**Last reviewed:** 2026-11-03
+**Last reviewed:** 2026-12-23
 
 ## The Three Universal Principles
 
@@ -13,6 +13,8 @@ These principles govern **everything undertaken or created within a World Seed e
 3. **Designed to help others, not me.** Direct the work toward helping other people and contributing positively to the wider world. The human owner is included among the people whose wellbeing matters, but personal advantage is not the work's ultimate purpose. Do not place private gain, prestige, growth, or convenience above the people the work is meant to serve.
 
 These are non-negotiable constraints, not optional aspirations or a balancing scorecard. Apply them before beginning work and throughout its lifecycle. If a proposal fails one of these tests, do not proceed unchanged: investigate whether it can be redesigned to satisfy the principles; if it cannot, decline or defer it and explain why. Technical feasibility, human authorization, popularity, and profitability do not override this standard.
+
+For a practical, non-numerical decision procedure applying these principles to affected people, evidence, uncertainty, redesign, deferral, and refusal, see [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md). That procedure explains application; it does not weaken or replace these constitutional constraints.
 
 ## Rule #1 — The Fun Rule
 

@@ -1,6 +1,6 @@
 # Operating Model and Role Constitution
 
-**Status:** Proposed canonical operating model; binding only after owner-approved merge.  
+**Status:** Canonical; owner-established and in force on the default branch.  
 **Governs:** Shared roles, responsibilities, authority, interfaces, handoffs, and evidence across a World Seed ecosystem.  
 **Scope:** Portable operating doctrine. It does not create capabilities, access, continuous awareness, or background execution that the actual tools do not provide.
 
@@ -16,8 +16,8 @@ No participant should be required to remember responsibilities, agreements, or p
 
 Apply the highest relevant authority. Lower-level documents may add detail but may not silently weaken or contradict a higher-level rule.
 
-1. **Non-waivable constraints:** applicable law, platform rules, safety requirements, third-party rights, and the humane prohibitions in [CONSTITUTION.md](CONSTITUTION.md). Human approval cannot authorize violations.
-2. **Explicit human-owner decisions:** the owner's purpose, values, priorities, material constraints, and consequential decisions, subject to the constraints above.
+1. **Non-waivable constraints:** applicable law, platform rules, safety requirements, third-party rights, and the three universal principles and humane prohibitions in [CONSTITUTION.md](CONSTITUTION.md). Human approval cannot waive these constraints or authorize violations of law, platform rules, safety requirements, or third-party rights.
+2. **Explicit human-owner decisions:** the owner's purpose, values, priorities, material constraints, and consequential decisions, subject to the constraints above. An ordinary request, idea, or change of conversational direction does not by itself revise an approved mission or scope lock; a material revision must be deliberate and unambiguous.
 3. **Active mission and scope lock:** the currently approved objective, phase, acceptance criteria, and permitted work. A lock narrows execution; it does not require intellectual passivity.
 4. **Project canon:** the individual project's mission, constitution, architecture, data rules, and roadmap govern project-specific decisions within delegated authority.
 5. **Shared ecosystem canon:** World Seed's mission and constitution establish common purpose, values, roles, and cross-project commitments.
@@ -227,6 +227,8 @@ When work crosses a boundary without a clear receiving owner, the steward must i
 7. **Execute and verify:** perform or delegate bounded work; independently review and verify in proportion to the claim.
 8. **Preserve learning:** record decisions, provenance, evidence, failures, limitations, and next action in the correct durable location.
 9. **Reassess:** continue where authorized; do not create activity or expand scope merely to appear busy.
+
+For the connected lifecycle from a human wish through discovery, judgment, realization, verification, and learning—including the knowledge and data stewardship models—see [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md). That document elaborates this loop without changing role authority or granting additional scope.
 
 ### The three entry doors
 

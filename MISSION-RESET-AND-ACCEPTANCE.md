@@ -1,7 +1,14 @@
 # Mission: Build a Wise Djinn That Helps Fulfill Worthwhile Wishes
 
-**Status:** Authoritative mission statement  
-**Date:** 2026-10-28
+**Status:** Authoritative mission and active-scope record  
+**Mission established:** 2026-10-28  
+**Current scope status checked:** 2026-12-23
+
+## Current acceptance state
+
+**State: LOCKED — first factory-trial acceptance is not recorded as passed.** No complete, owner-accepted evidence record for every finish-line condition is recorded in this document. Therefore the active execution lock below remains in force.
+
+This is a conservative governance state, not a claim that no implementation or testing has occurred. Work, elapsed time, a passing unit suite, a merged pull request, or a general capability mandate does not lift the lock. Lift it only after the finish-line conditions below have dated, inspectable evidence and the human owner explicitly accepts the milestone; record that decision and link the evidence here. Until then, follow the restricted scope below.
 
 ## Actual goal
 
@@ -43,9 +50,9 @@ A defect exposed by the trial may justify a narrow factory fix. A new idea, a th
 
 1. **Finish the foundation and plumbing.** Close concrete gaps in the builder, generated-project template, onboarding, governance, documentation, tests, and verification. Absorb useful Project Seed capabilities into World Seed so generation does not depend on a separate seed repository.
 2. **Prove project quality.** Use World Seed alone to generate a fresh, disposable project from a clear mission. Have a fresh builder follow the generated onboarding and develop the project far enough to evaluate coherence, completeness, usability, testability, and whether the architecture serves its mission. Record real evidence and defects; improve World Seed when the factory causes them.
-3. **Prepare the GitHub reset.** Identify the exact repositories and account state to clear, distinguishing World Seed and explicitly retained essentials from disposable experiments. Do not let old project preservation dictate the factory architecture.
-4. **Reset only at the agreed gate.** Once World Seed has produced a project that meets the quality bar, prepare the clean slate for the next real project. Repository deletion or other irreversible account changes require an exact inventory and explicit final human authorization.
-5. **Make recovery protect value.** Recovery is a welcome and important factory capability, not the lead objective. Once the builder can produce a worthy project, back that project up and prove restoration into an isolated location against a manifest. Expand recovery based on the real assets and risks of worthwhile projects, rather than treating every experimental repository as a preservation target.
+3. **Make recovery protect demonstrated value.** Only after project-quality proof, back up the worthy generated project and essential operating assets, then prove restoration into an isolated location against a manifest. Expand recovery based on the real assets and risks of worthwhile projects, rather than treating every experimental repository as a preservation target. Recovery protects the result; it is not a prerequisite to the first quality proof.
+4. **Prepare the GitHub reset.** After the worthy project and essential operating assets have an evidenced preservation path, identify the exact repositories and account state to clear, distinguishing World Seed and explicitly retained essentials from disposable experiments. Do not let old project preservation dictate the factory architecture.
+5. **Reset only at the agreed gate.** Execute the clean slate for the next real project only after recovery evidence, exact inventory review, and explicit final human authorization. Repository deletion or other irreversible account changes require authorization for the specific targets and actions.
 
 ## Operating principles
 

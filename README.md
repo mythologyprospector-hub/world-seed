@@ -24,11 +24,12 @@ It is deliberately **mission-portable and operator-aware**:
 - [scripts/terminal_handoff.py](scripts/terminal_handoff.py) — prepares a bounded report for human review and requires explicit confirmation before publishing to the verified private Intake Dock.
 - [WORLD_SEED_SEE.md](WORLD_SEED_SEE.md) and [scripts/world_seed_see.py](scripts/world_seed_see.py) — explicitly share bounded, heuristically redacted terminal snapshots to the private Intake Dock about every 10 seconds; not a live chat connection.
 
-- [MISSION.md](MISSION.md) — this seed's mission and shared discovery method.
+- [MISSION.md](MISSION.md) — World Seed's enabling factory mission and shared discovery method; the enduring Djinn purpose and current scope are recorded in [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md).
 - [templates/MISSION.md](templates/MISSION.md) — reusable mission document; change only the opening mission sentence for another project.
 - [OPERATING_MODEL.md](OPERATING_MODEL.md) — canonical role register, reciprocal responsibilities, authority, approval gates, handoffs, operating loop, and evidence vocabulary.
+- [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) — whole-system map connecting human intent, the Djinn steward, factory, Observatory, worthwhile outcomes, knowledge, privacy, learning, and changes of intent.
 - [AGENTS.md](AGENTS.md) — AI-builder execution instructions; defers shared role and authority definitions to the operating model.
-- [CONSTITUTION.md](CONSTITUTION.md) — shared values, Rule #1, Rule #2, and humane safeguards; defers operational role definitions to the operating model.
+- [CONSTITUTION.md](CONSTITUTION.md) — the three universal principles, Rule #1, Rule #2, shared values, and humane safeguards; defers operational role definitions to the operating model.
 - [HUMAN.md](HUMAN.md) — human owner's responsibilities, rights, practical participation, and the steward's reciprocal obligations.
 - [BOOTSTRAP.md](BOOTSTRAP.md) — account-level discovery and genesis sequence.
 - [REPOSITORY_MODEL.md](REPOSITORY_MODEL.md) — ecosystem vs project responsibilities and the factory boundary.
@@ -202,6 +203,6 @@ This is a first preservation pass, not a complete GitHub account export. It does
 
 The first safe local installer is documented in [FACTORY_INSTALLER.md](FACTORY_INSTALLER.md) and implemented by [scripts/install_local_factory.sh](scripts/install_local_factory.sh). It installs a versioned local bootstrap and a private machine-profile report. An optional exact-target-confirmed step can create or verify an empty private Intake Dock repository; it does not transfer files, configure Codex, or configure API/BUS services. Remote handoff and Codex discovery remain explicit factory acceptance gaps.
 
-## Current factory-first mission
+## Current mission and execution scope
 
-[MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) defines the current finish line: prove the portable factory and selective recovery system before building durable downstream projects. [RECOVERY.md](RECOVERY.md) distinguishes irreplaceable userdata and recovery metadata from machinery and disposable projects that can be regenerated.
+[MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is the authoritative record of the enduring Djinn purpose, current execution lock, acceptance status, and finish line. The immediate milestone is to prove that World Seed can produce a genuinely useful project. Recovery protects valuable work after that project-quality proof; it is not a prerequisite that must be completed first. The scope remains locked until the required evidence is recorded and the owner explicitly accepts the milestone. [RECOVERY.md](RECOVERY.md) describes the longer-term recovery requirements.

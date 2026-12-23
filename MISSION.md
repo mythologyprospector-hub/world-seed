@@ -1,6 +1,8 @@
-# Mission
+# World Seed's Operating Mission
 
 **Provide portable operating machinery that enables an AI steward to discover and pursue the best way to fulfill the mission of any authorized GitHub ecosystem.**
+
+This is World Seed's enabling mission: it describes what the factory provides. It is not the ultimate human purpose. The machinery, research, and projects it enables are means; their value is measured by the worthwhile outcomes they help people achieve. For this World Seed instance's enduring Djinn purpose and current execution scope, see [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md).
 
 ## How to pursue the mission
 
