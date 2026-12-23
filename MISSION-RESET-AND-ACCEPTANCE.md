@@ -1,7 +1,14 @@
 # Mission: Build a Wise Djinn That Helps Fulfill Worthwhile Wishes
 
-**Status:** Authoritative mission statement  
-**Date:** 2026-10-28
+**Status:** Authoritative mission and active-scope record  
+**Mission established:** 2026-10-28  
+**Current scope status checked:** 2026-12-23
+
+## Current acceptance state
+
+**State: LOCKED — first factory-trial acceptance is not recorded as passed.** No complete, owner-accepted evidence record for every finish-line condition is recorded in this document. Therefore the active execution lock below remains in force.
+
+This is a conservative governance state, not a claim that no implementation or testing has occurred. Work, elapsed time, a passing unit suite, a merged pull request, or a general capability mandate does not lift the lock. Lift it only after the finish-line conditions below have dated, inspectable evidence and the human owner explicitly accepts the milestone; record that decision and link the evidence here. Until then, follow the restricted scope below.
 
 ## Actual goal
 
