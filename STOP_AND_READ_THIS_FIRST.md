@@ -12,7 +12,7 @@ This public seed is not the authority for any one operator's private account inv
 
 ## ACTIVE REBUILD SCOPE — READ THE INSTANCE MISSION
 
-For this World Seed rebuild, [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is the controlling execution order and finish line. Complete only demonstrated foundation blockers, the bounded terminal-visibility/handoff path, and the fresh-project quality trial. Recovery expansion, omni-context, broad non-blocking audits, new subsystems, and unrelated cleanup are deferred until the project-quality gate passes. Generic capability lists below do not authorize doing every capability before that gate. Do not move the finish line without a demonstrated blocker or an explicit change in the human owner's mission.
+For this World Seed rebuild, [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is the single controlling record for the active execution order, acceptance state, and finish line. Its current status section determines whether the lock is active; do not infer that the lock has expired from the age of a date, activity elsewhere, or generic capability requirements. Complete only demonstrated foundation blockers, the bounded terminal-visibility/handoff path, and the fresh-project quality trial. Recovery expansion, omni-context, broad non-blocking audits, new subsystems, and unrelated cleanup are deferred until the project-quality gate passes. Generic capability lists below do not authorize doing every capability before that gate. Do not move the finish line without a demonstrated blocker or an explicit change in the human owner's mission.
 
 ## SHARED ROLE AND AUTHORITY MODEL
 
