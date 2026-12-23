@@ -27,6 +27,7 @@ It is deliberately **mission-portable and operator-aware**:
 - [MISSION.md](MISSION.md) — World Seed's enabling factory mission and shared discovery method; the enduring Djinn purpose and current scope are recorded in [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md).
 - [templates/MISSION.md](templates/MISSION.md) — reusable mission document; change only the opening mission sentence for another project.
 - [OPERATING_MODEL.md](OPERATING_MODEL.md) — canonical role register, reciprocal responsibilities, authority, approval gates, handoffs, operating loop, and evidence vocabulary.
+- [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md) — whole-system map connecting human intent, the Djinn steward, factory, Observatory, worthwhile outcomes, knowledge, privacy, learning, and changes of intent.
 - [AGENTS.md](AGENTS.md) — AI-builder execution instructions; defers shared role and authority definitions to the operating model.
 - [CONSTITUTION.md](CONSTITUTION.md) — the three universal principles, Rule #1, Rule #2, shared values, and humane safeguards; defers operational role definitions to the operating model.
 - [HUMAN.md](HUMAN.md) — human owner's responsibilities, rights, practical participation, and the steward's reciprocal obligations.
