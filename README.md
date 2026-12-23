@@ -24,11 +24,11 @@ It is deliberately **mission-portable and operator-aware**:
 - [scripts/terminal_handoff.py](scripts/terminal_handoff.py) — prepares a bounded report for human review and requires explicit confirmation before publishing to the verified private Intake Dock.
 - [WORLD_SEED_SEE.md](WORLD_SEED_SEE.md) and [scripts/world_seed_see.py](scripts/world_seed_see.py) — explicitly share bounded, heuristically redacted terminal snapshots to the private Intake Dock about every 10 seconds; not a live chat connection.
 
-- [MISSION.md](MISSION.md) — this seed's mission and shared discovery method.
+- [MISSION.md](MISSION.md) — World Seed's enabling factory mission and shared discovery method; the enduring Djinn purpose and current scope are recorded in [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md).
 - [templates/MISSION.md](templates/MISSION.md) — reusable mission document; change only the opening mission sentence for another project.
 - [OPERATING_MODEL.md](OPERATING_MODEL.md) — canonical role register, reciprocal responsibilities, authority, approval gates, handoffs, operating loop, and evidence vocabulary.
 - [AGENTS.md](AGENTS.md) — AI-builder execution instructions; defers shared role and authority definitions to the operating model.
-- [CONSTITUTION.md](CONSTITUTION.md) — shared values, Rule #1, Rule #2, and humane safeguards; defers operational role definitions to the operating model.
+- [CONSTITUTION.md](CONSTITUTION.md) — the three universal principles, Rule #1, Rule #2, shared values, and humane safeguards; defers operational role definitions to the operating model.
 - [HUMAN.md](HUMAN.md) — human owner's responsibilities, rights, practical participation, and the steward's reciprocal obligations.
 - [BOOTSTRAP.md](BOOTSTRAP.md) — account-level discovery and genesis sequence.
 - [REPOSITORY_MODEL.md](REPOSITORY_MODEL.md) — ecosystem vs project responsibilities and the factory boundary.
