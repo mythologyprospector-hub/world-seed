@@ -29,44 +29,57 @@ For this World Seed rebuild, [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND
 
 ## REQUIRED ORDER OF OPERATIONS
 
-### 1. Close the current foundation gate
+The controlling sequence is [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md). The first factory-trial finish line is project-quality proof. Do not smuggle deferred recovery, account-wide audits, or unrelated capabilities back into that finish line through this checklist.
+
+### 1. Close demonstrated foundation blockers
 
 - Establish a coherent, privacy-safe foundation on the actual default branch.
 - Resolve the pull-request stack deliberately; do not merge stacked drafts blindly.
 - Keep portable machinery, operator configuration, personal records, and private account inventory in distinct boundaries.
-- Make onboarding actionable for a non-programmer with a real machine and GitHub account.
-- Make validators catch missing essential files, broken instructions, unsafe privacy boundaries, false claims, and untested recovery assumptions.
+- Make generated onboarding actionable for a fresh builder.
+- Make validators catch missing essential files, broken instructions, unsafe privacy boundaries, false claims, and defects that directly block the acceptance trial.
+- Finish only the bounded terminal-visibility/handoff path authorized by the instance mission.
 
-### 2. Prove the factory's capabilities
+### 2. Prove project quality with a fresh factory trial
+
+Use World Seed alone to generate a fresh, disposable project for a genuinely worthwhile, bounded mission. Have a fresh builder follow the generated onboarding and produce a useful end-to-end result.
 
 Record evidence for:
-- fresh or isolated bootstrap;
-- paginated repository discovery and reconciliation against an explicitly authoritative expected inventory;
-- operator-profile continuity without depending on chat history;
-- source/ref backup integrity and accessible GitHub-only records/settings;
-- an isolated restoration drill for the exact scope claimed;
-- a disposable blank-start project used only as a factory acceptance test;
-- durable handoff to a new builder.
+- clean generation and coherent project canon;
+- usable onboarding that does not depend on undocumented chat history or operator intervention;
+- a mission-appropriate architecture and working implementation;
+- meaningful tests and reproducible setup;
+- useful documentation, provenance, and honest limitations;
+- evidence that the result addresses the intended need or question, not merely that an artifact exists;
+- factory-caused defects, their corrections, and the result of a repeated trial where needed.
 
-A passing test, export, backup file, green workflow, or written plan is useful evidence, but none alone proves complete account recovery or a working factory.
+Assess existence, function, usefulness, quality, and human value as distinct claims. A green workflow, passing unit suite, generated folder, written plan, or builder report proves only what it directly demonstrates. Record limitations and do not claim user benefit that has not been established.
 
-**Do not make perfect full-account backup a prerequisite when platform tier or permissions make it impossible.** Preserve and test the essential supported scope, enumerate unsupported or inaccessible categories and their consequences, record residual risk, and never claim to restore anything that cannot be restored. A bounded, evidenced recovery capability with honest limits is better than an impossible promise.
+**This is the first acceptance gate.** It does not require account-wide recovery, broad recovery acceptance, or a completed GitHub reset. The owner accepts the milestone only after the finish-line evidence in [MISSION-RESET-AND-ACCEPTANCE.md](MISSION-RESET-AND-ACCEPTANCE.md) is recorded and reviewed.
 
-### 3. Preserve essential evidence, not every project
+### 3. After project-quality acceptance, protect the demonstrated value
 
-Maintain distinct records for:
-- the observed account inventory; and
-- the essential preservation inventory required to rebuild the factory.
+Only after the first factory trial is explicitly accepted should the steward expand recovery work for the worthy project and the essential operating assets needed to continue.
 
-Account-specific survivor names and inventory belong in authorized private recovery storage, not in this public seed. Before removing anything, glean and preserve unique lessons, history, data, settings, and operating records the factory needs. Require integrity checks, scope-appropriate restoration evidence, explicit documentation and acceptance of unrecoverable gaps, and human authorization for the specific destructive operation.
+- Define the exact recovery scope and authoritative inventory.
+- Distinguish source/history, data, configuration, GitHub operating records, settings, permissions, and other categories; state what is and is not covered.
+- Verify backup integrity and perform an isolated restoration drill for the exact scope claimed.
+- Record inaccessible or unsupported categories, residual risks, and unrecoverable gaps.
+- Do not make perfect full-account backup a prerequisite when platform tier or permissions make it impossible. Preserve and test the essential supported scope and never claim to restore anything that cannot be restored.
 
-### 4. Rebuild only after the gates pass
+Recovery protects demonstrated value; it is not a substitute for proving project quality and must not be pulled forward as a prerequisite.
 
-The intended reset scope, the current account state, and the human authorization must be read from durable, authoritative sources. Do not delete or archive repositories merely because the factory-first mission is clear. Prefer reversible actions where practical. A successful reset is not proof of factory quality; the factory must demonstrate that it can rebuild reliably.
+### 4. Prepare and authorize any account reset separately
 
-### 5. Judge results by evidence
+- Prepare an exact keep/archive/delete inventory using current authoritative account state and the private operator configuration.
+- Distinguish World Seed and explicitly retained essentials from disposable experiments; preserve unique lessons or data only where there is a justified purpose.
+- Prefer reversible archival where uncertainty remains.
+- Obtain explicit human authorization for the exact irreversible actions after the inventory and consequences are reviewed.
+- Verify the resulting state. A successful reset is not proof of factory quality or complete recovery.
 
-Professional quality means appropriate architecture, maintainability, security and privacy, accessibility where relevant, useful documentation, automated quality gates, reproducible builds, honest claims, real user value, and evidence that the result works. Do not lower standards to flatter an operator or claim success before it is demonstrated.
+### 5. Judge and improve results by evidence
+
+Professional quality means appropriate architecture, maintainability, security and privacy, accessibility where relevant, useful documentation, automated quality gates, reproducible setup, honest claims, and evidence proportionate to the intended human benefit. Preserve failures and lessons; correct the smallest responsible layer and verify the correction.
 
 ## NEXT BUILDER
 
